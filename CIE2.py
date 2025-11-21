@@ -7,7 +7,7 @@ else:
     M1 = 85
     M2 = 60
     M3 = 70
-
+Total = Marks/len(Marks)
 if Marks >85:
     status = "Pass"
 elif Marks <60:
